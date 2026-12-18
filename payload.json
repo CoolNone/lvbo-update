@@ -1,0 +1,16 @@
+{
+ "version": "20261218.1318",
+ "sha256": "5db4b8d13978b76329703d82367d4f31a5c9959cd5b510af7e7fe5797d3b8ac3",
+ "size": 151710626,
+ "part": 94371840,
+ "parts": [
+  {
+   "name": "payload.zip.001",
+   "size": 94371840
+  },
+  {
+   "name": "payload.zip.002",
+   "size": 57338786
+  }
+ ]
+}
